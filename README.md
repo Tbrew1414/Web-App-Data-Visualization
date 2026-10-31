@@ -7,5 +7,4 @@ Tab 1 is the IMDB Score Distribution:
     shows. The users can select a min and max IMDB score, and can also change the        number of bins in the histogram. 
 
 Tab 2 is TV Shows by Release Year
-
     The tab displays a scatterplot comparing Netflix release years with IMDB scores.     Users can change the IMDB score range using the slider.
